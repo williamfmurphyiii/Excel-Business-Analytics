@@ -27,13 +27,13 @@ The workbook transforms detailed sales records into aggregated reports and visua
 
 ### Dashboard Overview
 
-![Manufacturing Sales Analytics Dashboard](screenshots/manufacturing_sales_dashboard.png)
+![Manufacturing Sales Analytics Dashboard](images/manufacturing_sales_dashboard.png)
 
 The dashboard consolidates multiple sales performance metrics and visualizations into a centralized reporting interface, enabling users to explore business performance across multiple dimensions.
 
 ### Interactive Filtering
 
-![Filtered Manufacturing Sales Dashboard](screenshots/manufacturing_sales_filtered.png)
+![Filtered Manufacturing Sales Dashboard](images/manufacturing_sales_filtered.png)
 
 The dashboard incorporates slicers and interactive filtering, allowing users to dynamically adjust reporting selections and investigate specific segments of the underlying sales data.
 
@@ -88,7 +88,7 @@ The models translate business requirements into mathematical objective functions
 
 ### Product Mix Optimization
 
-![Product Mix Optimization](screenshots/product_mix_optimization.png)
+![Product Mix Optimization](images/product_mix_optimization.png)
 
 This model demonstrates the formulation of a profit maximization problem using decision variables, resource constraints, and an objective function.
 
@@ -96,7 +96,7 @@ Excel Solver determines an appropriate production mix based on the specified bus
 
 ### Production and Inventory Planning
 
-![Production and Inventory Optimization](screenshots/production_inventory_optimization.png)
+![Production and Inventory Optimization](images/production_inventory_optimization.png)
 
 This model evaluates production and inventory decisions across a six-week planning horizon.
 
@@ -106,7 +106,7 @@ The model demonstrates how mathematical programming can support coordinated oper
 
 ### Resource Allocation and Sensitivity Analysis
 
-![Optimization Sensitivity Analysis](screenshots/optimization_sensitivity_analysis.png)
+![Optimization Sensitivity Analysis](images/optimization_sensitivity_analysis.png)
 
 The resource allocation model demonstrates how limited resources can be allocated among competing production requirements.
 
@@ -116,7 +116,7 @@ The analysis demonstrates the interpretation of optimization outputs beyond the 
 
 ### Excel Solver Configuration
 
-![Excel Solver Configuration](screenshots/solver_configuration.png)
+![Excel Solver Configuration](images/solver_configuration.png)
 
 The Solver Parameters window demonstrates the configuration of a mathematical optimization model within Microsoft Excel.
 
@@ -195,7 +195,7 @@ The project applies descriptive and inferential statistical methods to investiga
 
 ### Price Distribution Analysis
 
-![Vehicle Pricing Distribution](screenshots/vehicle_pricing_distribution.png)
+![Vehicle Pricing Distribution](images/vehicle_pricing_distribution.png)
 
 Histogram analysis was used to examine the distribution of vehicle asking prices.
 
@@ -203,7 +203,7 @@ Distribution analysis provides an initial understanding of the underlying data, 
 
 ### Regression Analysis
 
-![Vehicle Pricing Regression Analysis](screenshots/vehicle_pricing_regression.png)
+![Vehicle Pricing Regression Analysis](images/vehicle_pricing_regression.png)
 
 Regression analysis was performed to investigate the relationship between vehicle mileage and asking price.
 
@@ -213,7 +213,7 @@ The regression model achieved an R-squared value of approximately 0.553, indicat
 
 ### Analysis of Variance (ANOVA)
 
-![Vehicle Pricing ANOVA](screenshots/vehicle_pricing_anova.png)
+![Vehicle Pricing ANOVA](images/vehicle_pricing_anova.png)
 
 Analysis of variance was conducted to evaluate whether differences in average asking prices across pickup truck models were statistically significant.
 
@@ -337,7 +337,7 @@ The findings should not be interpreted as causal conclusions or current vehicle 
     |-- Production-Inventory-and-Workforce-Optimization.xlsx
     |-- Pickup-Truck-Pricing-Statistical-Analysis.xlsx
     |
-    |-- screenshots/
+    |-- images/
         |-- manufacturing_sales_dashboard.png
         |-- manufacturing_sales_filtered.png
         |-- product_mix_optimization.png
@@ -444,4 +444,3 @@ Optimization results depend on the assumptions, constraints, and input values sp
 The screenshots embedded in this README provide static previews of the original Excel workbooks. Interactive functionality, underlying formulas, and analytical model configurations can be explored by downloading the corresponding workbooks.
 
 The projects are intended to demonstrate analytical methodology and technical proficiency rather than provide commercial, financial, or operational recommendations.
-
